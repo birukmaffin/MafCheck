@@ -1,0 +1,4 @@
+<resources>
+    <style name="Theme.App" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Sheet" parent="android:Theme.Material.Light.Dialog.NoActionBar" />
+</resources>
